@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+google-generativeai
+cohere
+qdrant-client
+python-dotenv
+requests
+beautifulsoup4
